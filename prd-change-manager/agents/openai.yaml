@@ -1,4 +1,0 @@
-interface:
-  display_name: "PRD Change Manager"
-  short_description: "对比 PRD 修改，整理影响与版本建议，按确认清单局部写回并保留历史"
-  default_prompt: "使用 $prd-change-manager 比较当前 PRD 与上次基线，报告变化、影响和版本建议，列出待确认的具体写回清单。"
